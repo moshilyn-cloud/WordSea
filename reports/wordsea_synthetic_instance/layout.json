@@ -1,0 +1,1452 @@
+{
+  "input_kind": "synthetic",
+  "canvas_px": {
+    "width": 455,
+    "height": 132
+  },
+  "coordinate_system": "top-left origin; x right; y down; exclusive right and bottom",
+  "positions": {
+    "m001": {
+      "center_px": [
+        196.0,
+        82.0
+      ],
+      "text_box_px": {
+        "left": 157,
+        "top": 73,
+        "right": 235,
+        "bottom": 91
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m001",
+        "记忆内容": "合成角色周一早上磨了一小份浅烘豆。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.46,
+            "I": 0.5
+          }
+        },
+        "简单描述": "磨浅烘豆",
+        "颜色": "#81573A",
+        "位置": null,
+        "归属": [
+          "n001"
+        ]
+      }
+    },
+    "m002": {
+      "center_px": [
+        274.0,
+        82.0
+      ],
+      "text_box_px": {
+        "left": 235,
+        "top": 73,
+        "right": 313,
+        "bottom": 91
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m002",
+        "记忆内容": "合成角色换成细嘴壶，练习稳定注水。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.44,
+            "I": 0.5
+          }
+        },
+        "简单描述": "换细嘴壶",
+        "颜色": "#67442D",
+        "位置": null,
+        "归属": [
+          "n001"
+        ]
+      }
+    },
+    "m003": {
+      "center_px": [
+        197.0,
+        100.0
+      ],
+      "text_box_px": {
+        "left": 148,
+        "top": 91,
+        "right": 246,
+        "bottom": 109
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m003",
+        "记忆内容": "合成角色把手冲的萃取比例记在本上。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.38,
+            "I": 0.5
+          }
+        },
+        "简单描述": "记萃取比例",
+        "颜色": "#8D5532",
+        "位置": null,
+        "归属": [
+          "n001"
+        ]
+      }
+    },
+    "m004": {
+      "center_px": [
+        372.5,
+        16.0
+      ],
+      "text_box_px": {
+        "left": 334,
+        "top": 7,
+        "right": 411,
+        "bottom": 25
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m004",
+        "记忆内容": "合成角色在薄雾中沿河跑过拱桥。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.54,
+            "I": 0.5
+          }
+        },
+        "简单描述": "雾里跑桥",
+        "颜色": "#22614E",
+        "位置": null,
+        "归属": [
+          "n002"
+        ]
+      }
+    },
+    "m005": {
+      "center_px": [
+        305.0,
+        32.0
+      ],
+      "text_box_px": {
+        "left": 266,
+        "top": 23,
+        "right": 344,
+        "bottom": 41
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m005",
+        "记忆内容": "合成角色给河岸的晨跑路线计时。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.48,
+            "I": 0.5
+          }
+        },
+        "简单描述": "晨跑计时",
+        "颜色": "#28785A",
+        "位置": null,
+        "归属": [
+          "n002"
+        ]
+      }
+    },
+    "m006": {
+      "center_px": [
+        313.0,
+        10.0
+      ],
+      "text_box_px": {
+        "left": 274,
+        "top": 1,
+        "right": 352,
+        "bottom": 19
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m006",
+        "记忆内容": "合成角色在河边的柳荫下热身。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.44,
+            "I": 0.5
+          }
+        },
+        "简单描述": "柳荫热身",
+        "颜色": "#39684E",
+        "位置": null,
+        "归属": [
+          "n002"
+        ]
+      }
+    },
+    "m007": {
+      "center_px": [
+        127.0,
+        38.0
+      ],
+      "text_box_px": {
+        "left": 88,
+        "top": 29,
+        "right": 166,
+        "bottom": 47
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m007",
+        "记忆内容": "合成角色拍下街角店铺的老招牌。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.55,
+            "I": 0.5
+          }
+        },
+        "简单描述": "拍老招牌",
+        "颜色": "#42467D",
+        "位置": null,
+        "归属": [
+          "n003"
+        ]
+      }
+    },
+    "m008": {
+      "center_px": [
+        89.0,
+        19.0
+      ],
+      "text_box_px": {
+        "left": 50,
+        "top": 10,
+        "right": 128,
+        "bottom": 28
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m008",
+        "记忆内容": "合成角色雨后拍了小巷路面的倒影。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.51,
+            "I": 0.5
+          }
+        },
+        "简单描述": "雨中倒影",
+        "颜色": "#514E8B",
+        "位置": null,
+        "归属": [
+          "n003"
+        ]
+      }
+    },
+    "m009": {
+      "center_px": [
+        284.0,
+        67.0
+      ],
+      "text_box_px": {
+        "left": 235,
+        "top": 58,
+        "right": 333,
+        "bottom": 76
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m009",
+        "记忆内容": "合成角色晨跑后坐在河边喝手冲咖啡。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.61,
+            "I": 0.5
+          }
+        },
+        "简单描述": "河边喝咖啡",
+        "颜色": "#705C28",
+        "位置": null,
+        "归属": [
+          "n001",
+          "n002"
+        ]
+      }
+    },
+    "m010": {
+      "center_px": [
+        229.5,
+        50.0
+      ],
+      "text_box_px": {
+        "left": 171,
+        "top": 41,
+        "right": 288,
+        "bottom": 59
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m010",
+        "记忆内容": "合成角色沿河晨跑，停下来拍了常去的咖啡店。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.71,
+            "I": 0.5
+          }
+        },
+        "简单描述": "晨跑拍咖啡店",
+        "颜色": "#674160",
+        "位置": null,
+        "归属": [
+          "n001",
+          "n002",
+          "n003"
+        ]
+      }
+    },
+    "m011": {
+      "center_px": [
+        148.0,
+        17.0
+      ],
+      "text_box_px": {
+        "left": 119,
+        "top": 8,
+        "right": 177,
+        "bottom": 26
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m011",
+        "记忆内容": "合成角色用相机记录巷尾的蓝色窗格。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.39,
+            "I": 0.5
+          }
+        },
+        "简单描述": "蓝窗格",
+        "颜色": "#363F71",
+        "位置": null,
+        "归属": [
+          "n003"
+        ]
+      }
+    },
+    "m012": {
+      "center_px": [
+        199.0,
+        35.0
+      ],
+      "text_box_px": {
+        "left": 170,
+        "top": 26,
+        "right": 228,
+        "bottom": 44
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m012",
+        "记忆内容": "合成角色在图书馆借了一本当代诗集。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.31,
+            "I": 0.5
+          }
+        },
+        "简单描述": "借诗集",
+        "颜色": "#70436D",
+        "位置": null,
+        "归属": []
+      }
+    },
+    "m013": {
+      "center_px": [
+        177.0,
+        66.0
+      ],
+      "text_box_px": {
+        "left": 138,
+        "top": 57,
+        "right": 216,
+        "bottom": 75
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m013",
+        "记忆内容": "合成角色傍晚走进画廊看一场街景展。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.37,
+            "I": 0.5
+          }
+        },
+        "简单描述": "暮色画廊",
+        "颜色": "#684A82",
+        "位置": null,
+        "归属": []
+      }
+    },
+    "m014": {
+      "center_px": [
+        210.0,
+        123.0
+      ],
+      "text_box_px": {
+        "left": 161,
+        "top": 114,
+        "right": 259,
+        "bottom": 132
+      },
+      "font_size_px": 20,
+      "record": {
+        "id": "m014",
+        "记忆内容": "合成角色在阅读札记里描写咖啡香气。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.32,
+            "I": 0.5
+          }
+        },
+        "简单描述": "咖啡香札记",
+        "颜色": "#7F4F4A",
+        "位置": null,
+        "归属": []
+      }
+    },
+    "n001": {
+      "center_px": [
+        237.0,
+        95.5
+      ],
+      "text_box_px": {
+        "left": 127,
+        "top": 69,
+        "right": 347,
+        "bottom": 122
+      },
+      "font_size_px": 56,
+      "record": {
+        "id": "n001",
+        "记忆内容": "合成角色喜欢研究早晨的手冲咖啡。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.58,
+            "I": 0.5
+          }
+        },
+        "简单描述": "晨间咖啡",
+        "颜色": "#72482E",
+        "位置": null,
+        "归属": [
+          "m001",
+          "m002",
+          "m003",
+          "m009",
+          "m010"
+        ]
+      }
+    },
+    "n002": {
+      "center_px": [
+        345.5,
+        26.0
+      ],
+      "text_box_px": {
+        "left": 236,
+        "top": 0,
+        "right": 455,
+        "bottom": 52
+      },
+      "font_size_px": 56,
+      "record": {
+        "id": "n002",
+        "记忆内容": "合成角色常在清晨沿着河岸跑步。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.84,
+            "I": 0.5
+          }
+        },
+        "简单描述": "沿河慢跑",
+        "颜色": "#236658",
+        "位置": null,
+        "归属": [
+          "m004",
+          "m005",
+          "m006",
+          "m009",
+          "m010"
+        ]
+      }
+    },
+    "n003": {
+      "center_px": [
+        114.0,
+        31.0
+      ],
+      "text_box_px": {
+        "left": 4,
+        "top": 5,
+        "right": 224,
+        "bottom": 57
+      },
+      "font_size_px": 56,
+      "record": {
+        "id": "n003",
+        "记忆内容": "合成角色常带相机观察街巷的光影。",
+        "维度": {
+          "与我的关系": {
+            "值": 0.75,
+            "I": 0.5
+          }
+        },
+        "简单描述": "街巷摄影",
+        "颜色": "#3D4D85",
+        "位置": null,
+        "归属": [
+          "m007",
+          "m008",
+          "m010",
+          "m011"
+        ]
+      }
+    }
+  },
+  "node_field_scale_xy_px": {
+    "n001": [
+      138.56832000000003,
+      33.38236800000001
+    ],
+    "n002": [
+      137.938464,
+      32.752512
+    ],
+    "n003": [
+      138.56832000000003,
+      32.752512
+    ]
+  },
+  "metrics": {
+    "membership_fields": [
+      {
+        "node": "n001",
+        "member": "m010",
+        "distance_px": 46.11398920067532,
+        "field_distance": 1.3640692147760278,
+        "center_inside_node": false
+      },
+      {
+        "node": "n002",
+        "member": "m009",
+        "distance_px": 73.91380114701178,
+        "field_distance": 1.3288405982056677,
+        "center_inside_node": false
+      },
+      {
+        "node": "n002",
+        "member": "m010",
+        "distance_px": 118.45674315968678,
+        "field_distance": 1.115416550022854,
+        "center_inside_node": false
+      },
+      {
+        "node": "n003",
+        "member": "m010",
+        "distance_px": 117.05233872076201,
+        "field_distance": 1.0155232688873466,
+        "center_inside_node": false
+      },
+      {
+        "node": "n001",
+        "member": "m009",
+        "distance_px": 54.96589851899085,
+        "field_distance": 0.9186533728276288,
+        "center_inside_node": false
+      },
+      {
+        "node": "n002",
+        "member": "m006",
+        "distance_px": 36.22499137335991,
+        "field_distance": 0.5423626823432323,
+        "center_inside_node": true
+      },
+      {
+        "node": "n001",
+        "member": "m001",
+        "distance_px": 43.165379646193315,
+        "field_distance": 0.5010890081502509,
+        "center_inside_node": true
+      },
+      {
+        "node": "n003",
+        "member": "m011",
+        "distance_px": 36.76955262170047,
+        "field_distance": 0.49286563998755095,
+        "center_inside_node": true
+      },
+      {
+        "node": "n001",
+        "member": "m002",
+        "distance_px": 39.38591118661596,
+        "field_distance": 0.4846041602582666,
+        "center_inside_node": true
+      },
+      {
+        "node": "n003",
+        "member": "m008",
+        "distance_px": 27.730849247724095,
+        "field_distance": 0.40839613245279427,
+        "center_inside_node": true
+      },
+      {
+        "node": "n002",
+        "member": "m004",
+        "distance_px": 28.792360097775937,
+        "field_distance": 0.36267656928954695,
+        "center_inside_node": true
+      },
+      {
+        "node": "n002",
+        "member": "m005",
+        "distance_px": 40.94203219186854,
+        "field_distance": 0.34607178847621856,
+        "center_inside_node": true
+      },
+      {
+        "node": "n001",
+        "member": "m003",
+        "distance_px": 40.252329125157466,
+        "field_distance": 0.318590197275191,
+        "center_inside_node": true
+      },
+      {
+        "node": "n003",
+        "member": "m007",
+        "distance_px": 14.7648230602334,
+        "field_distance": 0.23340848021378027,
+        "center_inside_node": true
+      }
+    ],
+    "member_centers_inside_node_count": 9,
+    "member_distribution_by_node": [
+      {
+        "node": "n001",
+        "members": 5,
+        "centers_inside": 3,
+        "inside_x_span_px": 78.0,
+        "inside_y_span_px": 18.0
+      },
+      {
+        "node": "n002",
+        "members": 5,
+        "centers_inside": 3,
+        "inside_x_span_px": 67.5,
+        "inside_y_span_px": 22.0
+      },
+      {
+        "node": "n003",
+        "members": 4,
+        "centers_inside": 3,
+        "inside_x_span_px": 59.0,
+        "inside_y_span_px": 21.0
+      }
+    ],
+    "mean_field_distance": 0.6737548330833112,
+    "minimum_background_gap_px": 12,
+    "background_side_by_side_pairs": 1,
+    "coverage_excess_count": 0,
+    "maximum_coverage_ratio": 0.17027417027417027,
+    "label_coverage": [
+      {
+        "id": "m004",
+        "ratio": 0.17027417027417027,
+        "overlaps": [
+          "m005",
+          "m006"
+        ]
+      },
+      {
+        "id": "m002",
+        "ratio": 0.16666666666666666,
+        "overlaps": [
+          "m009"
+        ]
+      },
+      {
+        "id": "m012",
+        "ratio": 0.16379310344827586,
+        "overlaps": [
+          "m010"
+        ]
+      },
+      {
+        "id": "m009",
+        "ratio": 0.1626984126984127,
+        "overlaps": [
+          "m002",
+          "m010"
+        ]
+      },
+      {
+        "id": "m006",
+        "ratio": 0.15384615384615385,
+        "overlaps": [
+          "m004"
+        ]
+      },
+      {
+        "id": "m010",
+        "ratio": 0.14909781576448244,
+        "overlaps": [
+          "m009",
+          "m012",
+          "m013"
+        ]
+      },
+      {
+        "id": "m013",
+        "ratio": 0.14814814814814814,
+        "overlaps": [
+          "m001",
+          "m010"
+        ]
+      },
+      {
+        "id": "m011",
+        "ratio": 0.13793103448275862,
+        "overlaps": [
+          "m008"
+        ]
+      },
+      {
+        "id": "m008",
+        "ratio": 0.10256410256410256,
+        "overlaps": [
+          "m011"
+        ]
+      },
+      {
+        "id": "m001",
+        "ratio": 0.08404558404558404,
+        "overlaps": [
+          "m013"
+        ]
+      },
+      {
+        "id": "m005",
+        "ratio": 0.014245014245014245,
+        "overlaps": [
+          "m004"
+        ]
+      },
+      {
+        "id": "m003",
+        "ratio": 0.0,
+        "overlaps": []
+      },
+      {
+        "id": "m007",
+        "ratio": 0.0,
+        "overlaps": []
+      },
+      {
+        "id": "m014",
+        "ratio": 0.0,
+        "overlaps": []
+      }
+    ],
+    "text_bounds_area_px2": 59532,
+    "text_box_union_area_px2": 38085,
+    "cosine_neighbor_overlap": 0.6612903225806451,
+    "neighbor_matches": 41,
+    "neighbor_comparisons": 62,
+    "neighbors_by_id": [
+      {
+        "id": "m010",
+        "ratio": 0.0,
+        "matches": 0,
+        "cosine_neighbors": [
+          {
+            "id": "n003",
+            "cosine": 0.7856630830439063
+          },
+          {
+            "id": "m009",
+            "cosine": 0.7673724693929898
+          },
+          {
+            "id": "n002",
+            "cosine": 0.7423819149508779
+          },
+          {
+            "id": "m008",
+            "cosine": 0.7036825750274338
+          }
+        ],
+        "visual_neighbors": [
+          "m012",
+          "n001",
+          "m001",
+          "m002"
+        ]
+      },
+      {
+        "id": "m001",
+        "ratio": 0.5,
+        "matches": 2,
+        "cosine_neighbors": [
+          {
+            "id": "m002",
+            "cosine": 0.983100956105788
+          },
+          {
+            "id": "n001",
+            "cosine": 0.980499232594921
+          },
+          {
+            "id": "m003",
+            "cosine": 0.9783369766642562
+          },
+          {
+            "id": "m009",
+            "cosine": 0.8550877947600305
+          }
+        ],
+        "visual_neighbors": [
+          "m003",
+          "m013",
+          "n001",
+          "m014"
+        ]
+      },
+      {
+        "id": "m002",
+        "ratio": 0.5,
+        "matches": 2,
+        "cosine_neighbors": [
+          {
+            "id": "m001",
+            "cosine": 0.983100956105788
+          },
+          {
+            "id": "m003",
+            "cosine": 0.9725871535757172
+          },
+          {
+            "id": "n001",
+            "cosine": 0.9484352945754887
+          },
+          {
+            "id": "m009",
+            "cosine": 0.8297814838490595
+          }
+        ],
+        "visual_neighbors": [
+          "m009",
+          "n001",
+          "m010",
+          "m005"
+        ]
+      },
+      {
+        "id": "m012",
+        "ratio": 0.5,
+        "matches": 1,
+        "cosine_neighbors": [
+          {
+            "id": "m013",
+            "cosine": 0.8501398901178264
+          },
+          {
+            "id": "m014",
+            "cosine": 0.7782720911534194
+          }
+        ],
+        "visual_neighbors": [
+          "m010",
+          "m013"
+        ]
+      },
+      {
+        "id": "m013",
+        "ratio": 0.5,
+        "matches": 1,
+        "cosine_neighbors": [
+          {
+            "id": "m012",
+            "cosine": 0.8501398901178264
+          },
+          {
+            "id": "m011",
+            "cosine": 0.811437556950436
+          }
+        ],
+        "visual_neighbors": [
+          "m001",
+          "m012"
+        ]
+      },
+      {
+        "id": "m014",
+        "ratio": 0.5,
+        "matches": 1,
+        "cosine_neighbors": [
+          {
+            "id": "m012",
+            "cosine": 0.7782720911534194
+          },
+          {
+            "id": "m003",
+            "cosine": 0.7445453751799296
+          }
+        ],
+        "visual_neighbors": [
+          "m003",
+          "n001"
+        ]
+      },
+      {
+        "id": "m003",
+        "ratio": 0.6,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "m001",
+            "cosine": 0.9783369766642562
+          },
+          {
+            "id": "m002",
+            "cosine": 0.9725871535757172
+          },
+          {
+            "id": "n001",
+            "cosine": 0.9620117412366729
+          },
+          {
+            "id": "m009",
+            "cosine": 0.8573505376008282
+          },
+          {
+            "id": "m014",
+            "cosine": 0.7445453751799296
+          }
+        ],
+        "visual_neighbors": [
+          "m001",
+          "m014",
+          "m013",
+          "n001",
+          "m010"
+        ]
+      },
+      {
+        "id": "m005",
+        "ratio": 0.6666666666666666,
+        "matches": 2,
+        "cosine_neighbors": [
+          {
+            "id": "m004",
+            "cosine": 0.9919129724344854
+          },
+          {
+            "id": "n002",
+            "cosine": 0.9309225918208802
+          },
+          {
+            "id": "m006",
+            "cosine": 0.8481678647986631
+          }
+        ],
+        "visual_neighbors": [
+          "m006",
+          "m009",
+          "n002"
+        ]
+      },
+      {
+        "id": "m009",
+        "ratio": 0.6666666666666666,
+        "matches": 4,
+        "cosine_neighbors": [
+          {
+            "id": "n001",
+            "cosine": 0.9297567057614914
+          },
+          {
+            "id": "m003",
+            "cosine": 0.8573505376008282
+          },
+          {
+            "id": "m001",
+            "cosine": 0.8550877947600305
+          },
+          {
+            "id": "m002",
+            "cosine": 0.8297814838490595
+          },
+          {
+            "id": "m010",
+            "cosine": 0.7673724693929898
+          },
+          {
+            "id": "n002",
+            "cosine": 0.7085154570932158
+          }
+        ],
+        "visual_neighbors": [
+          "m002",
+          "m005",
+          "n001",
+          "m010",
+          "m006",
+          "n002"
+        ]
+      },
+      {
+        "id": "m008",
+        "ratio": 0.75,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "n003",
+            "cosine": 0.968109217365186
+          },
+          {
+            "id": "m011",
+            "cosine": 0.9231501470256125
+          },
+          {
+            "id": "m007",
+            "cosine": 0.9157045880152064
+          },
+          {
+            "id": "m010",
+            "cosine": 0.7036825750274338
+          }
+        ],
+        "visual_neighbors": [
+          "n003",
+          "m007",
+          "m011",
+          "m013"
+        ]
+      },
+      {
+        "id": "m011",
+        "ratio": 0.75,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "n003",
+            "cosine": 0.9350381613967466
+          },
+          {
+            "id": "m007",
+            "cosine": 0.927024348520583
+          },
+          {
+            "id": "m008",
+            "cosine": 0.9231501470256125
+          },
+          {
+            "id": "m013",
+            "cosine": 0.811437556950436
+          }
+        ],
+        "visual_neighbors": [
+          "m007",
+          "n003",
+          "m012",
+          "m013"
+        ]
+      },
+      {
+        "id": "n001",
+        "ratio": 0.75,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "m001",
+            "cosine": 0.980499232594921
+          },
+          {
+            "id": "m003",
+            "cosine": 0.9620117412366729
+          },
+          {
+            "id": "m002",
+            "cosine": 0.9484352945754887
+          },
+          {
+            "id": "m009",
+            "cosine": 0.9297567057614914
+          }
+        ],
+        "visual_neighbors": [
+          "m014",
+          "m002",
+          "m003",
+          "m001"
+        ]
+      },
+      {
+        "id": "n003",
+        "ratio": 0.75,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "m008",
+            "cosine": 0.968109217365186
+          },
+          {
+            "id": "m007",
+            "cosine": 0.9445937209546194
+          },
+          {
+            "id": "m011",
+            "cosine": 0.9350381613967466
+          },
+          {
+            "id": "m010",
+            "cosine": 0.7856630830439063
+          }
+        ],
+        "visual_neighbors": [
+          "m007",
+          "m008",
+          "m011",
+          "m013"
+        ]
+      },
+      {
+        "id": "n002",
+        "ratio": 0.8,
+        "matches": 4,
+        "cosine_neighbors": [
+          {
+            "id": "m006",
+            "cosine": 0.9746726519338628
+          },
+          {
+            "id": "m004",
+            "cosine": 0.9609730994951284
+          },
+          {
+            "id": "m005",
+            "cosine": 0.9309225918208802
+          },
+          {
+            "id": "m010",
+            "cosine": 0.7423819149508779
+          },
+          {
+            "id": "m009",
+            "cosine": 0.7085154570932158
+          }
+        ],
+        "visual_neighbors": [
+          "m004",
+          "m006",
+          "m005",
+          "m009",
+          "m002"
+        ]
+      },
+      {
+        "id": "m004",
+        "ratio": 1.0,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "m005",
+            "cosine": 0.9919129724344854
+          },
+          {
+            "id": "n002",
+            "cosine": 0.9609730994951284
+          },
+          {
+            "id": "m006",
+            "cosine": 0.9034821756920608
+          }
+        ],
+        "visual_neighbors": [
+          "n002",
+          "m006",
+          "m005"
+        ]
+      },
+      {
+        "id": "m006",
+        "ratio": 1.0,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "n002",
+            "cosine": 0.9746726519338628
+          },
+          {
+            "id": "m004",
+            "cosine": 0.9034821756920608
+          },
+          {
+            "id": "m005",
+            "cosine": 0.8481678647986631
+          }
+        ],
+        "visual_neighbors": [
+          "m005",
+          "n002",
+          "m004"
+        ]
+      },
+      {
+        "id": "m007",
+        "ratio": 1.0,
+        "matches": 3,
+        "cosine_neighbors": [
+          {
+            "id": "n003",
+            "cosine": 0.9445937209546194
+          },
+          {
+            "id": "m011",
+            "cosine": 0.927024348520583
+          },
+          {
+            "id": "m008",
+            "cosine": 0.9157045880152064
+          }
+        ],
+        "visual_neighbors": [
+          "n003",
+          "m011",
+          "m008"
+        ]
+      }
+    ],
+    "worst_examples": {
+      "memberships": [
+        {
+          "node": "n001",
+          "member": "m010",
+          "distance_px": 46.11398920067532,
+          "field_distance": 1.3640692147760278,
+          "center_inside_node": false
+        },
+        {
+          "node": "n002",
+          "member": "m009",
+          "distance_px": 73.91380114701178,
+          "field_distance": 1.3288405982056677,
+          "center_inside_node": false
+        },
+        {
+          "node": "n002",
+          "member": "m010",
+          "distance_px": 118.45674315968678,
+          "field_distance": 1.115416550022854,
+          "center_inside_node": false
+        },
+        {
+          "node": "n003",
+          "member": "m010",
+          "distance_px": 117.05233872076201,
+          "field_distance": 1.0155232688873466,
+          "center_inside_node": false
+        },
+        {
+          "node": "n001",
+          "member": "m009",
+          "distance_px": 54.96589851899085,
+          "field_distance": 0.9186533728276288,
+          "center_inside_node": false
+        }
+      ],
+      "coverage": [
+        {
+          "id": "m004",
+          "ratio": 0.17027417027417027,
+          "overlaps": [
+            "m005",
+            "m006"
+          ]
+        },
+        {
+          "id": "m002",
+          "ratio": 0.16666666666666666,
+          "overlaps": [
+            "m009"
+          ]
+        },
+        {
+          "id": "m012",
+          "ratio": 0.16379310344827586,
+          "overlaps": [
+            "m010"
+          ]
+        },
+        {
+          "id": "m009",
+          "ratio": 0.1626984126984127,
+          "overlaps": [
+            "m002",
+            "m010"
+          ]
+        },
+        {
+          "id": "m006",
+          "ratio": 0.15384615384615385,
+          "overlaps": [
+            "m004"
+          ]
+        }
+      ],
+      "neighbors": [
+        {
+          "id": "m010",
+          "ratio": 0.0,
+          "matches": 0,
+          "cosine_neighbors": [
+            {
+              "id": "n003",
+              "cosine": 0.7856630830439063
+            },
+            {
+              "id": "m009",
+              "cosine": 0.7673724693929898
+            },
+            {
+              "id": "n002",
+              "cosine": 0.7423819149508779
+            },
+            {
+              "id": "m008",
+              "cosine": 0.7036825750274338
+            }
+          ],
+          "visual_neighbors": [
+            "m012",
+            "n001",
+            "m001",
+            "m002"
+          ]
+        },
+        {
+          "id": "m001",
+          "ratio": 0.5,
+          "matches": 2,
+          "cosine_neighbors": [
+            {
+              "id": "m002",
+              "cosine": 0.983100956105788
+            },
+            {
+              "id": "n001",
+              "cosine": 0.980499232594921
+            },
+            {
+              "id": "m003",
+              "cosine": 0.9783369766642562
+            },
+            {
+              "id": "m009",
+              "cosine": 0.8550877947600305
+            }
+          ],
+          "visual_neighbors": [
+            "m003",
+            "m013",
+            "n001",
+            "m014"
+          ]
+        },
+        {
+          "id": "m002",
+          "ratio": 0.5,
+          "matches": 2,
+          "cosine_neighbors": [
+            {
+              "id": "m001",
+              "cosine": 0.983100956105788
+            },
+            {
+              "id": "m003",
+              "cosine": 0.9725871535757172
+            },
+            {
+              "id": "n001",
+              "cosine": 0.9484352945754887
+            },
+            {
+              "id": "m009",
+              "cosine": 0.8297814838490595
+            }
+          ],
+          "visual_neighbors": [
+            "m009",
+            "n001",
+            "m010",
+            "m005"
+          ]
+        },
+        {
+          "id": "m012",
+          "ratio": 0.5,
+          "matches": 1,
+          "cosine_neighbors": [
+            {
+              "id": "m013",
+              "cosine": 0.8501398901178264
+            },
+            {
+              "id": "m014",
+              "cosine": 0.7782720911534194
+            }
+          ],
+          "visual_neighbors": [
+            "m010",
+            "m013"
+          ]
+        },
+        {
+          "id": "m013",
+          "ratio": 0.5,
+          "matches": 1,
+          "cosine_neighbors": [
+            {
+              "id": "m012",
+              "cosine": 0.8501398901178264
+            },
+            {
+              "id": "m011",
+              "cosine": 0.811437556950436
+            }
+          ],
+          "visual_neighbors": [
+            "m001",
+            "m012"
+          ]
+        }
+      ]
+    },
+    "semantic_edge_count": 31,
+    "node_semantic_edge_count": 0,
+    "records_without_semantic_edges": [],
+    "canvas_area_px2": 60060,
+    "foreground_fill_ratio": 0.3272394272394272,
+    "mean_nearby_text_gap_px": 4.183115984257007,
+    "nearby_text_gap_px_by_id": {
+      "m001": 0.0,
+      "m002": 0.0,
+      "m003": 1.6666666666666667,
+      "m004": 11.005049346146118,
+      "m005": 1.3333333333333333,
+      "m006": 8.666666666666666,
+      "m007": 2.6666666666666665,
+      "m008": 10.558574433451978,
+      "m009": 0.0,
+      "m010": 0.0,
+      "m011": 1.0,
+      "m012": 1.3333333333333333,
+      "m013": 3.3333333333333335,
+      "m014": 17.0
+    }
+  }
+}

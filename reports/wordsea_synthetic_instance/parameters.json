@@ -1,0 +1,95 @@
+{
+  "input_kind": "synthetic",
+  "inputs": {
+    "records": {
+      "path": "datasets\\memory_graph_synthetic\\image_memories.json",
+      "sha256": "619bb9f328a7e771b9e8171393e10bfa82e6ed57d6c4e4da7ebf0f4e2cd384d6"
+    },
+    "neighbors": {
+      "path": "datasets\\memory_graph_synthetic\\neighbors.json",
+      "sha256": "ae25d387a0961d29a6fce42b5d1fc78a38d5ba0693563c0d9ffd6682d83c1951"
+    }
+  },
+  "python": "3.11.6",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "font": {
+    "face": "SimHei",
+    "file": {
+      "path": "C:\\Windows\\Fonts\\simhei.ttf",
+      "sha256": "9b1959db3b3abeb7efdaec26edf7dfe871a6039de8d614af7248575207be629e"
+    }
+  },
+  "render_time": "2026-11-28T16:54:57.581391+00:00",
+  "dynamic_font_size_records": 0,
+  "node_size_px": 56,
+  "text_size_px": 20,
+  "axis_size_px": 14,
+  "opacity": 0.5,
+  "overlap_limit": 0.2,
+  "axis_strength": 0.3,
+  "memory_axis_strength": 0.025,
+  "memory_axis_scope": "all",
+  "unassigned_axis_strength": 0.05,
+  "coverage_direction": "axis-aware",
+  "close_local_gaps": true,
+  "center_unassigned": true,
+  "node_opacity": 0.25,
+  "node_gap_px": 12,
+  "text_halo_px": 1,
+  "text_halo_color": "#E6E6E6",
+  "text_halo_opacity": 0.5,
+  "gravity": 0.75,
+  "gravity_field": "glyph-ellipse",
+  "field_cost_weight": 0.19,
+  "memory_semantic_strength": 0.5,
+  "cosine_cutoff": 0.7,
+  "seed": 0,
+  "iterations_per_scale": 96,
+  "restarts": 3,
+  "compaction_factors": [
+    1.16,
+    1.0,
+    0.86,
+    0.73,
+    0.61,
+    0.51
+  ],
+  "quality_tolerance": 0.065,
+  "padding_px": 0,
+  "background": "#FFFFFF",
+  "timing": {
+    "neighbor_input_seconds": 0.0006557000015163794,
+    "measurement_seconds": 0.026996700005838647,
+    "layout_seconds": 0.7688944999972591,
+    "rendering_seconds": 0.035794900002656505
+  },
+  "sources_sha256": {
+    "__init__.py": "e5514ffdd45778203492303402ee3d23c9be8a77c1cbda13b9dfef6c41e4efaa",
+    "__main__.py": "3ba5d1d6433898b4f67b3880731368fc0c3a685ed10ba3e37d295df104177546",
+    "axis.py": "ff4e1fa7c7f2e1b894f95135b966ddfa9376aec21e5bc0fc843f72eeef817f6c",
+    "dimensions.py": "dc96a939f7726fd8e1237cf142e3c2ecfe0393ba3e4f28b879a0e8917bdb6eef",
+    "forgetting.py": "8868625ce599c868f2bb44e50ad227c56e2ac0044098640180c4d95556537c07",
+    "inputs.py": "c2189b8a292351b8c680813fbacf5d988bac8fa00a686d1c7ce6475fa295d72c",
+    "layout.py": "e8101170dab8ca5199a4722d90d35c1270ef80d3c1a34aa7ffe838f2e4a1fcbc",
+    "local_encoder.py": "ee956dfc8ba1bfb0034ddee47c934e0e66ee6d17e10258734154c808d2dc8a3e",
+    "metrics.py": "fe171a7578ac07f43c6017e743568d520b202f845ec0265ccca659fd6f7ec474",
+    "neighbors.py": "99aa75205beba14a75b1c5d890caad89c10ea944f0eeff661963f0521a158905",
+    "organization.py": "27fab2ee7132a8eb4e28a1d182c9301959a708903923942a8f398aa17492361d",
+    "render.py": "0090db9509117ddb8f9aa7a7fee6eee5b2150a72659d95056d908101648691bb",
+    "wavepackets.py": "a31530a439c0e09ce89ffd1aa92adbfa0c9eb921c309197bdf7e114480699885"
+  },
+  "semantic_edges": 31,
+  "search": {
+    "candidates": 54,
+    "feasible_candidates": 4,
+    "selected_restart": 1,
+    "selected_scale_factor": 0.51,
+    "base_length_px": 95.87629390660217,
+    "horizontal_scale": 1.0,
+    "labels_shifted_along_row": 1,
+    "unassigned_labels_centered": 0,
+    "width_before_centering_px": 455,
+    "reference_width_px": 455,
+    "used_reference_layout": false
+  }
+}

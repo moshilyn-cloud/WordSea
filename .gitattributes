@@ -1,0 +1,6 @@
+# Preserve byte-level validation for the frozen LoCoMo fixtures.
+/datasets/locomo_confounds_80/retrieval_memories.json -text
+/datasets/locomo_confounds_80/organized_v2/retrieval_memories.json -text
+/datasets/locomo_confounds_80/organized_v2/organization_plan.json -text
+/datasets/locomo_confounds_80/organized_v2/PREVIEW.zh-CN.md -text
+/datasets/locomo_confounds_80/organized_v2/neighbors.json -text

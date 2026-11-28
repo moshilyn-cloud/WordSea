@@ -1,0 +1,11 @@
+/.venv/
+/_archive/
+/draft/
+/__pycache__/
+*.py[cod]
+/datasets/tsumugi_memories/
+/runtime/
+/models/
+/reports/*
+!/reports/wordsea_synthetic_instance/
+!/reports/wordsea_formal_instance/
