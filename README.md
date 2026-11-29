@@ -162,11 +162,10 @@ wordsea/
 │   └── prompts/                # 工具提示词与 JSON 参数规范
 ├── datasets/                   # 基准与公开评测数据集
 │   ├── locomo_confounds_80/    # 80 条带混淆项的标准评测集及校验脚本
-│   └── memory_graph_synthetic/ # 14 条合成日常记忆基准沙盒
-├── experiments/                # 学术评测与对照实验
-│   └── membership_recovery/    # 节点大字背景净空率对比评测脚本（compare.py）
-├── reports/                    # 官方实测样图与布局输出
-├── docs/                       # 架构设计文稿与白皮书
+│   └── memory_graph_synthetic/ # 3 个合成节点和 14 条合成普通记忆
+├── experiments/                # 评测与对照实验
+│   └── membership_recovery/    # 归属位置对照分析（compare.py）
+├── reports/                    # 样图及相应布局和参数
 ├── AGENTS.md                   # 维护与开发规范
 └── README.md                   # 本说明文档
 ```
@@ -178,7 +177,7 @@ wordsea/
 ### 5.1 环境要求
 - **Python**: 3.12 或更新版本
 - **操作系统**: Windows（使用 Windows GDI 原生黑体 `SimHei` 进行文字度量与排版）
-- **基础依赖**: Python 标准库即可运行单元测试及基于预生成近邻表的排版；若需在线计算语义向量，需要安装 `numpy`、`torch` CPU 版及 `transformers`。
+- **基础依赖**: Python 标准库即可运行单元测试及基于预生成近邻表的排版。现场计算语义向量需要安装 `numpy`、`torch` CPU 版及 `transformers`，并准备本地模型权重。
 
 ### 5.2 运行回归测试
 在仓库根目录执行以下命令，验证所有算法、波包与渲染逻辑：
@@ -189,35 +188,47 @@ python -B -X utf8 -m unittest discover -s wordsea/tests -v
 
 ### 5.3 命令行出图示例
 
+绘图会修改输入记录的字号和坐标。下面的命令把记录副本和输出放在 Git 忽略的 `runtime/wordsea-examples/` 中。
+
 #### 示例 1：使用极简合成数据快速验证（单图）
 ```powershell
+$demo = 'runtime/wordsea-examples'
+New-Item -ItemType Directory -Force $demo | Out-Null
+Copy-Item datasets/memory_graph_synthetic/image_memories.json "$demo/synthetic-records.json"
 python -B -X utf8 -m wordsea `
-  --records datasets/memory_graph_synthetic/image_memories.json `
+  --records "$demo/synthetic-records.json" `
   --neighbors datasets/memory_graph_synthetic/neighbors.json `
   --input-kind synthetic `
-  --output reports/wordsea_synthetic_instance
+  --output "$demo/synthetic"
 ```
 
 #### 示例 2：全量生成三维星图（时间 + 好坏评价 + 与我的关系）
 ```powershell
+$demo = 'runtime/wordsea-examples'
+New-Item -ItemType Directory -Force $demo | Out-Null
+Copy-Item datasets/locomo_confounds_80/organized_v2/image_memories.json "$demo/formal-records.json"
 python -B -X utf8 -m wordsea `
-  --records datasets/locomo_confounds_80/organized_v2/image_memories.json `
+  --records "$demo/formal-records.json" `
   --neighbors datasets/locomo_confounds_80/organized_v2/neighbors.json `
   --time-origin '2022-11-07T20:57:00+08:00' `
   --seed 0 `
   --input-kind formal `
-  --output reports/wordsea_formal_instance
+  --output "$demo/formal"
 ```
 
 #### 示例 3：启用本地 BGE 模型即时编码
 若本地存有 `bge-base-zh` 权重，可省略 `--neighbors`，直接指定 `--model` 实时计算向量：
 ```powershell
+$demo = 'runtime/wordsea-examples'
+New-Item -ItemType Directory -Force $demo | Out-Null
+Copy-Item datasets/locomo_confounds_80/organized_v2/image_memories.json "$demo/bge-records.json"
 python -B -X utf8 -m wordsea `
-  --records datasets/locomo_confounds_80/organized_v2/image_memories.json `
+  --records "$demo/bge-records.json" `
   --model ./models/bge-base-zh `
   --time-origin '2022-11-07T20:57:00+08:00' `
   --cosine-cutoff 0.70 `
-  --output reports/wordsea_live_encoded
+  --input-kind formal `
+  --output "$demo/bge"
 ```
 
 ---
@@ -234,10 +245,10 @@ python -B -X utf8 -m wordsea `
 ### 环境变量配置
 | 环境变量 | 默认值 | 说明 |
 | :--- | :--- | :--- |
-| `WORDSEA_DIR` | `./runtime/wordsea` | 可写的工作运行目录，存放运行时生成的图片与布局 JSON |
+| `WORDSEA_DIR` | `./runtime/wordsea` | 存放运行时记忆记录、图片与布局 JSON 的可写目录 |
 | `WORDSEA_PYTHON` | `python` | 具备 PyTorch CPU 与 Transformers 环境的 Python 解释器路径 |
 | `WORDSEA_MODEL` | `./models/bge-base-zh` | 本地中文 BGE 向量模型权重目录 |
-| `WORDSEA_SEED` | `datasets/locomo_confounds_80/...` | 首次初始化记忆库时使用的种子 JSON 模板 |
+| `WORDSEA_SEED` | `datasets/locomo_confounds_80/organized_v2/image_memories.json` | 首次初始化记忆库时使用的种子 JSON。自用记忆数据可放在 Git 忽略的 `datasets/private/` 中 |
 
 ---
 
@@ -250,4 +261,4 @@ python -B -X utf8 -m wordsea `
 
 ## License
 
-本项目遵循 MIT 开源许可证。
+WordSea 原创代码和文档采用 [MIT 许可](LICENSE)。`datasets/locomo_confounds_80/` 中的 LoCoMo 衍生数据，以及用它生成的 `reports/wordsea_formal_instance/` 布局和样图，沿用 LoCoMo 的署名与非商业条款。 [数据来源、改动和许可](datasets/locomo_confounds_80/README.md#来源与许可)

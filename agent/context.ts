@@ -4,7 +4,6 @@ import { join, resolve } from "node:path";
 import type { ExtensionContext, ProviderContextPrefix } from "@oh-my-pi/pi-coding-agent";
 
 const project = resolve(import.meta.dir, "..");
-const workspace = resolve(project, "../..");
 const idleLimit = 8 * 60 * 60 * 1000;
 const graphNames = [
 	["time", "时间"],
@@ -19,19 +18,14 @@ interface SnapshotState {
 }
 
 export function createWordSeaContext() {
-	const root = resolve(
-		process.env.WORDSEA_DIR ?? process.env.TSUMUGI_WORDSEA_DIR ?? join(project, "runtime/wordsea"),
-	);
+	const root = resolve(process.env.WORDSEA_DIR ?? join(project, "runtime/wordsea"));
 	const python =
 		process.env.WORDSEA_PYTHON ??
-		process.env.TSUMUGI_WORDSEA_PYTHON ??
 		(process.platform === "win32" ? "python.exe" : "python");
 	const seed =
 		process.env.WORDSEA_SEED ??
-		process.env.TSUMUGI_WORDSEA_SEED ??
 		join(project, "datasets/locomo_confounds_80/organized_v2/image_memories.json");
-	const model =
-		process.env.WORDSEA_MODEL ?? process.env.TSUMUGI_WORDSEA_MODEL ?? join(project, "models/bge-base-zh");
+	const model = process.env.WORDSEA_MODEL ?? join(project, "models/bge-base-zh");
 	let sessionId: string | undefined;
 	let state: SnapshotState = { lastActivity: 0 };
 	let prefix: ProviderContextPrefix | undefined;

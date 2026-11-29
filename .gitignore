@@ -3,7 +3,7 @@
 /draft/
 /__pycache__/
 *.py[cod]
-/datasets/tsumugi_memories/
+/datasets/private/
 /runtime/
 /models/
 /reports/*

@@ -4,8 +4,4 @@
 
 [绘图记录](image_memories.json)中的正文、关系值和颜色均为合成数据。[近邻表](neighbors.json)来自人工指定的五维向量，经 L2 归一化后计算余弦，每条保留五个近邻。该表用来验证布局，真实中文 BGE 结果见正式库运行记录。
 
-在项目根目录运行以下命令。
-
-```powershell
-python -B -X utf8 -m memory_graph --records datasets/memory_graph_synthetic/image_memories.json --neighbors datasets/memory_graph_synthetic/neighbors.json --input-kind synthetic --output reports/memory_graph/synthetic_current
-```
+从项目根目录按单图示例运行 `python -B -X utf8 -m wordsea`。示例会在运行目录使用输入副本。 [出图命令](../../README.md#53-命令行出图示例)
